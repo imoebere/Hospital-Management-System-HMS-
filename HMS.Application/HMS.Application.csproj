@@ -6,4 +6,28 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\HMS.Domain\HMS.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Common\Behaviors\" />
+    <Folder Include="Common\Exceptions\" />
+    <Folder Include="Common\Interfaces\" />
+    <Folder Include="Common\Models\" />
+    <Folder Include="Features\Admissions\" />
+    <Folder Include="Features\Appointments\" />
+    <Folder Include="Features\Authentication\" />
+    <Folder Include="Features\Billing\" />
+    <Folder Include="Features\Departments\" />
+    <Folder Include="Features\Discharges\" />
+    <Folder Include="Features\Doctors\" />
+    <Folder Include="Features\LabTests\" />
+    <Folder Include="Features\MedicalRecords\" />
+    <Folder Include="Features\Medications\" />
+    <Folder Include="Features\Reports\" />
+    <Folder Include="Features\Prescriptions\" />
+    <Folder Include="Features\Patients\" />
+  </ItemGroup>
+
 </Project>

@@ -5,6 +5,12 @@ VisualStudioVersion = 17.14.38010.16 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HMS.API", "HMS.API\HMS.API.csproj", "{5BFC88DF-F44D-4A8F-8F83-0F65399B146D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HMS.Application", "HMS.Application\HMS.Application.csproj", "{66089BEF-65DC-4E05-BFD0-5EA170FB968E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HMS.Domain", "HMS.Domain\HMS.Domain.csproj", "{4160CE7E-6220-4F0F-9E89-3F960FFCEE99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HMS.Infrastructure", "HMS.Infrastructure\HMS.Infrastructure.csproj", "{0091367C-9CC3-4E25-85CB-09EBA88D2432}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +21,18 @@ Global
 		{5BFC88DF-F44D-4A8F-8F83-0F65399B146D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5BFC88DF-F44D-4A8F-8F83-0F65399B146D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5BFC88DF-F44D-4A8F-8F83-0F65399B146D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66089BEF-65DC-4E05-BFD0-5EA170FB968E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66089BEF-65DC-4E05-BFD0-5EA170FB968E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66089BEF-65DC-4E05-BFD0-5EA170FB968E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66089BEF-65DC-4E05-BFD0-5EA170FB968E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4160CE7E-6220-4F0F-9E89-3F960FFCEE99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4160CE7E-6220-4F0F-9E89-3F960FFCEE99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4160CE7E-6220-4F0F-9E89-3F960FFCEE99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4160CE7E-6220-4F0F-9E89-3F960FFCEE99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0091367C-9CC3-4E25-85CB-09EBA88D2432}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0091367C-9CC3-4E25-85CB-09EBA88D2432}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0091367C-9CC3-4E25-85CB-09EBA88D2432}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0091367C-9CC3-4E25-85CB-09EBA88D2432}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
