@@ -6,7 +6,11 @@ using System.Threading.Tasks;
 
 namespace HMS.Domain.Enums
 {
-    internal class PrescriptionStatus
+    public enum PrescriptionStatus
     {
+        Pending = 1,
+        PartiallyDispensed = 2,
+        Dispensed = 3,
+        Cancelled = 4
     }
 }
