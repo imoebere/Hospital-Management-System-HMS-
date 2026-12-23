@@ -1,9 +1,11 @@
 using HMS.Infrastructure;
+using HMS.Application;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 // Infrastructure
+builder.Services.AddApplication();
 builder.Services.AddInfrastructure(builder.Configuration);
 
 builder.Services.AddControllers();
