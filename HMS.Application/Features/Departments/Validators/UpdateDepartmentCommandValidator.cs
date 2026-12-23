@@ -1,16 +1,17 @@
 ﻿using FluentValidation;
+using HMS.Application.Features.Departments.Commands.UpdateDepartment;
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace HMS.Application.Features.Departments.Commands.CreateDepartment
+
+namespace HMS.Application.Features.Departments.Validators
 {
-    public sealed class CreateDepartmentCommandValidator : AbstractValidator<CreateDepartmentCommand>
+    public sealed class UpdateDepartmentCommandValidator : AbstractValidator<UpdateDepartmentCommand>
     {
-        public CreateDepartmentCommandValidator()
+        public UpdateDepartmentCommandValidator()
         {
+            RuleFor(x => x.Id)
+                .NotEmpty();
+
             RuleFor(x => x.Name)
                 .NotEmpty().WithMessage("Department name is required.")
                 .MaximumLength(100);

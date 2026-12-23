@@ -1,4 +1,5 @@
-﻿using HMS.Infrastructure.Identity;
+﻿using HMS.Application.Common.Interfaces;
+using HMS.Infrastructure.Identity;
 using HMS.Infrastructure.Persistence;
 using HMS.Infrastructure.Persistence.Interceptors;
 using Microsoft.EntityFrameworkCore;
@@ -34,6 +35,10 @@ namespace HMS.Infrastructure
                 options.UseSqlServer(connectionString);
                 options.AddInterceptors(serviceProvider.GetRequiredService<AuditableEntityInterceptor>());
             });
+
+            // When a handler asks for IApplicationDbContext, give it the same ApplicationDbContext
+            services.AddScoped<IApplicationDbContext>(provider =>
+                provider.GetRequiredService<ApplicationDbContext>());
 
             // 3. Identity: registers UserManager and RoleManager on top of our DbContext
             services

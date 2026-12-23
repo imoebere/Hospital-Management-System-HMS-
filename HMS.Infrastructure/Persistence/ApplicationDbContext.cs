@@ -1,4 +1,5 @@
-﻿using HMS.Domain.Common;
+﻿using HMS.Application.Common.Interfaces;
+using HMS.Domain.Common;
 using HMS.Domain.Entities.Appointments;
 using HMS.Domain.Entities.Billing;
 using HMS.Domain.Entities.Hospital;
@@ -17,7 +18,7 @@ using System.Linq.Expressions;
 
 namespace HMS.Infrastructure.Persistence
 {
-    public class ApplicationDbContext : IdentityDbContext<ApplicationUser, ApplicationRole, Guid>
+    public class ApplicationDbContext : IdentityDbContext<ApplicationUser, ApplicationRole, Guid>, IApplicationDbContext 
     {
         public ApplicationDbContext(DbContextOptions<ApplicationDbContext> options)
        : base(options)
